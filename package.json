@@ -1,0 +1,21 @@
+{
+  "name": "strawberry",
+  "version": "1.0.0",
+  "description": "testing",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "node .",
+    "setup": "node node_modules/@reclaimprotocol/zk-symmetric-crypto/lib/scripts/download-files",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@reclaimprotocol/attestor-core": "^5.0.7",
+    "@reclaimprotocol/tls": "^0.1.3"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
