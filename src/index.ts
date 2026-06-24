@@ -51,6 +51,7 @@ const main = async () => {
             client: {
                 url: 'wss://attestor.reclaimprotocol.org:444/ws',
             },
+            zkEngine: 'gnark',
         }, isHttpOff);
         console.info('[RUNNER] response received')
         const uuid = randomUUID();
